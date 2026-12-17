@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://globaloffshore.com.br/sitemap.xml
+Sitemap: https://globaloffshoreltda.com.br/sitemap.xml
